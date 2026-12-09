@@ -2,6 +2,8 @@ import React, { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import banner from "../components/images/titelan/logo.png";
 import no_poster from "../components/images/titelan/titelan_no_poster.png";
+import titelan_2026_2 from "../components/images/titelan/titelan_2026_2.png";
+import titelan_2026_1 from "../components/images/titelan/titelan_2026_1.png";
 import titelan_2025_2 from "../components/images/titelan/titelan_2025_2.png";
 import titelan_2025_1 from "../components/images/titelan/titelan_2025_1.png";
 import titelan_2024_2 from "../components/images/titelan/titelan_2024_2_ig.jpg";
@@ -91,6 +93,48 @@ const Titelan = () => {
           <h1>{t("pastTitelans")}</h1>
         </div>
         <div className="titelanContainer">
+          <div className="partner-break"></div>
+          <div className="partner-item">
+            <div className="titelan-info-container">
+              <img
+                className="titelan-poster"
+                src={titelan_2026_2}
+                alt="Titelan 2026 II Poster"
+              />
+              <div className="titelan-info">
+                <h2>TiTeLAN 2026 II</h2>
+                <p>13.-15.11.2026</p>
+                <p>{t("location")}: TAMK Liikuntasali</p>
+                <p>
+                  {t("tournaments")}: Pro Pilkki 2, Smash Bros Ultimate, Golf With Your Friends
+                </p>
+              </div>
+            </div>
+            <div className="partner-desc"></div>
+          </div>
+          <div className="partner-break"></div>
+
+          <div className="partner-break"></div>
+          <div className="partner-item">
+            <div className="titelan-info-container">
+              <img
+                className="titelan-poster"
+                src={titelan_2026_1}
+                alt="Titelan 2026 I Poster"
+              />
+              <div className="titelan-info">
+                <h2>TiTeLAN 2026 I</h2>
+                <p>20.-22.3.2026</p>
+                <p>{t("location")}: TAMK Liikuntasali</p>
+                <p>
+                  {t("tournaments")}: Pro Pilkki 2, Gang Beasts, Golf With Your Friends
+                </p>
+              </div>
+            </div>
+            <div className="partner-desc"></div>
+          </div>
+          <div className="partner-break"></div>
+
           <div className="partner-break"></div>
           <div className="partner-item">
             <div className="titelan-info-container">
