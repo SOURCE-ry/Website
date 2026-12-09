@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.dea86a76.css",
-    "main.js": "/static/js/main.57346551.js",
+    "main.js": "/static/js/main.cd3b0336.js",
     "static/js/787.9ed5246f.chunk.js": "/static/js/787.9ed5246f.chunk.js",
     "static/media/laura.jpg": "/static/media/laura.5319fb545ed7cb639ab3.jpg",
     "static/media/nelli.jpg": "/static/media/nelli.c2aa81ee8f97c08a05be.jpg",
@@ -42,11 +42,13 @@
     "static/media/vertti.jpg": "/static/media/vertti.a5f051cb2cc88c3fe3a7.jpg",
     "static/media/juuso.jpg": "/static/media/juuso.463237192cc18542dfc4.jpg",
     "static/media/titelan_2025_2.png": "/static/media/titelan_2025_2.5d3cc246100dddacf458.png",
+    "static/media/titelan_2026_1.png": "/static/media/titelan_2026_1.72be6af25b37ca5a8e79.png",
     "static/media/titelan_2013_2_recreation.png": "/static/media/titelan_2013_2_recreation.99282eaed58a65db4fb5.png",
     "static/media/titelan_2023_1_ig.jpg": "/static/media/titelan_2023_1_ig.821ff51c6fd1c7f75874.jpg",
     "static/media/titelan_2025_1.png": "/static/media/titelan_2025_1.5d1ec853f1fe37403d27.png",
     "static/media/jonna.jpg": "/static/media/jonna.6ec1a2ceb3e2c3afc454.jpg",
     "static/media/tapahtumat.jpeg": "/static/media/tapahtumat.8795a9b63b9d82f5e7a3.jpeg",
+    "static/media/titelan_2026_2.png": "/static/media/titelan_2026_2.85c0ab41514571974b51.png",
     "static/media/oskari.jpg": "/static/media/oskari.5d61e5aac69a7d540dc5.jpg",
     "static/media/arttu.jpg": "/static/media/arttu.e1f9485a6ced765aa7b6.jpg",
     "static/media/titelan_2018.jpg": "/static/media/titelan_2018.89cb467b0a4028caeae6.jpg",
@@ -85,11 +87,11 @@
     "static/media/profitsoftware.png": "/static/media/profitsoftware.2ff09b757d07f798dabf.png",
     "index.html": "/index.html",
     "main.dea86a76.css.map": "/static/css/main.dea86a76.css.map",
-    "main.57346551.js.map": "/static/js/main.57346551.js.map",
+    "main.cd3b0336.js.map": "/static/js/main.cd3b0336.js.map",
     "787.9ed5246f.chunk.js.map": "/static/js/787.9ed5246f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.dea86a76.css",
-    "static/js/main.57346551.js"
+    "static/js/main.cd3b0336.js"
   ]
 }
